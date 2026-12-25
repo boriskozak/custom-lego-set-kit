@@ -1,0 +1,70 @@
+{
+  "name": "mo",
+  "glb": "../models/source-glb/mo_meshy.glb",
+  "out_dir": "../out",
+  "size_mm": 19.75,
+  "size_axis": "height",
+  "yaw_deg": 0,
+  "voxel_mm": 0.06,
+  "base_cut_mm": 0.25,
+  "min_feature_mm": 0,
+  "line_width_mm": 0.22,
+  "layer_mm": 0.14,
+  "refine_levels": 2,
+  "palette": [
+    {
+      "slot": 1,
+      "name": "white",
+      "rgb": [
+        240,
+        240,
+        236
+      ]
+    },
+    {
+      "slot": 2,
+      "name": "grey",
+      "rgb": [
+        150,
+        152,
+        158
+      ],
+      "also": [
+        [
+          175,
+          200,
+          225
+        ]
+      ]
+    },
+    {
+      "slot": 3,
+      "name": "black",
+      "rgb": [
+        30,
+        30,
+        32
+      ],
+      "also": [
+        [
+          200,
+          110,
+          120
+        ]
+      ]
+    },
+    {
+      "slot": 4,
+      "name": "copper",
+      "rgb": [
+        200,
+        120,
+        60
+      ]
+    }
+  ],
+  "base_slot": 1,
+  "target_faces": 250000,
+  "force_base_below_mm": 0.6,
+  "_notes": "4-colour Mo. For the printed 3-colour version, set remap {\"4\": \"2\"}. For the 2-colour paint-later version, delete grey/copper and paint them."
+}

@@ -1,0 +1,45 @@
+{
+  "out_dir": "../out",
+  "voxel_mm": 0.06,
+  "base_cut_mm": 0.25,
+  "min_feature_mm": 0,
+  "line_width_mm": 0.22,
+  "layer_mm": 0.14,
+  "refine_levels": 0,
+  "target_faces": 250000,
+  "base_slot": 1,
+  "force_base_below_mm": 0.6,
+  "name": "ruby",
+  "glb": "../models/source-glb/ruby_meshy.glb",
+  "size_mm": 19,
+  "size_axis": "height",
+  "palette": [
+    {
+      "slot": 1,
+      "name": "black",
+      "rgb": [
+        25,
+        25,
+        28
+      ],
+      "also": [
+        [
+          80,
+          70,
+          70
+        ],
+        [
+          200,
+          110,
+          120
+        ],
+        [
+          240,
+          240,
+          240
+        ]
+      ]
+    }
+  ],
+  "_notes": "Single colour on purpose: a black dog prints in about 6 minutes. Paint eye highlights after. Ruby sits, so she's sized by height; 19 mm is a guess to match Mo, we didn't record her final size."
+}

@@ -1,0 +1,82 @@
+{
+  "out_dir": "../out",
+  "voxel_mm": 0.06,
+  "base_cut_mm": 0.25,
+  "min_feature_mm": 0,
+  "line_width_mm": 0.22,
+  "layer_mm": 0.14,
+  "refine_levels": 2,
+  "target_faces": 250000,
+  "base_slot": 1,
+  "force_base_below_mm": 0.6,
+  "name": "george",
+  "glb": "../models/source-glb/george_meshy_figure_study.glb",
+  "size_mm": 36,
+  "size_axis": "length",
+  "palette": [
+    {
+      "slot": 1,
+      "name": "white",
+      "rgb": [
+        245,
+        240,
+        232
+      ],
+      "also": [
+        [
+          220,
+          120,
+          130
+        ]
+      ]
+    },
+    {
+      "slot": 2,
+      "name": "gold",
+      "rgb": [
+        205,
+        150,
+        70
+      ],
+      "also": [
+        [
+          170,
+          110,
+          50
+        ],
+        [
+          230,
+          190,
+          120
+        ]
+      ]
+    },
+    {
+      "slot": 3,
+      "name": "black",
+      "rgb": [
+        25,
+        22,
+        22
+      ],
+      "also": [
+        [
+          75,
+          50,
+          35
+        ]
+      ]
+    }
+  ],
+  "catchlights": {
+    "eye_slot": 3,
+    "white_slot": 1,
+    "radius_mm": 0.22,
+    "eye_area_mm2": [
+      0.2,
+      3.0
+    ],
+    "min_height_frac": 0.55
+  },
+  "_notes": "Mostly white dog with gold ears, back and tail, like the printed one. Pink tongue maps to white so it can be painted. Dark brown eyes map to black. Feet forced white so layer 1 has no swaps."
+}
